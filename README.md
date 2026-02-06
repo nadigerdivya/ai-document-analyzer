@@ -76,3 +76,5 @@ npm run dev
 Frontend runs at:
 http://localhost:5173
 
+Login with user1@gmail.com for existing user functionality. Use any valid email address for new user functionality.
+

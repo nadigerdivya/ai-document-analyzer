@@ -16,14 +16,14 @@ Built with React (Vite) on the frontend and FastAPI on the backend.
 
 🛠 Tech Stack
 -------------
-Frontend
+Frontend :
     React (Vite)
     Context API (user state)
     Axios
     Tailwind CSS
     React Toastify
 
-Backend
+Backend :
     FastAPI
     OpenAI API
     Python
